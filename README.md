@@ -91,7 +91,7 @@ Explores how student characteristics and learning patterns can inform course rec
 
 ## 🖥️ Application
 
-The project uses **Streamlit** to provide an interactive web interface for data exploration and analysis.
+The project uses **Streamlit** to provide an interactive web interface for data exploration & analysis.
 
 The application includes the following workspaces, subject to the current implementation:
 
